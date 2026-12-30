@@ -1,0 +1,21 @@
+{
+  "cases": [
+    {
+      "input": "55\n",
+      "output": "55 is a multiple of 5."
+    },
+    {
+      "input": "36\n",
+      "output": "36 is a multiple of 3."
+    },
+    {
+      "input": "92\n",
+      "output": "92 is not a multiple of 3 or 5."
+    },
+    {
+      "input": "15\n",
+      "output": "15 is a multiple of 3 and 5."
+    }
+  ],
+  "hidden_cases": []
+}

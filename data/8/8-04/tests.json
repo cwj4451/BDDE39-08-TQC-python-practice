@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "learning python is funny\n",
+      "output": "LEARNING PYTHON IS FUNNY\nLearning Python Is Funny"
+    },
+    {
+      "input": "hello world\n",
+      "output": "HELLO WORLD\nHello World"
+    },
+    {
+      "input": "python practice\n",
+      "output": "PYTHON PRACTICE\nPython Practice"
+    }
+  ],
+  "hidden_cases": []
+}

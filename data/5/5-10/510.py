@@ -30,28 +30,14 @@ Fn = Fn-1 + Fn-2
 範例輸出2
 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 
 '''
-# 簡易寫法
-num = eval(input())
+
 def compute(num):
-    l = [0,1]
-    if num > 2:
-        for i in range(num-2): 
-            l.append(l[-2] + l[-1])
-    return l
-
-l = compute(num)
-for n in l:
-    print(n, end=" ")
+    values = [0, 1]
+    for _ in range(num - 2):
+        values.append(values[-2] + values[-1])
+    return values
 
 
-
-# 一般寫法
-num = eval(input())
-def compute(num):
-    if num == 0: return 0
-    if num == 1: return 1
-    return compute(num - 1) + compute(num - 2)
-s = ''
-for i in range(0, num):
-    s += str(compute(i)) + ' '
-print(s)
+num = int(input())
+for value in compute(num):
+    print(value, end=" ")

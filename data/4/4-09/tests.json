@@ -4,6 +4,15 @@
       "input": "2\n1\n8\n2\n2\n",
       "output": "Total votes of No.1: Nami =  0\nTotal votes of No.2: Chopper =  1\nTotal null votes =  0\nTotal votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  1\nTotal null votes =  0\nTotal votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  1\nTotal null votes =  1\nTotal votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  2\nTotal null votes =  1\nTotal votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  3\nTotal null votes =  1\n=> No.2 Chopper won the election.",
       "files": {}
+    },
+    {
+      "input": "1\n1\n1\n2\n3\n",
+      "output": "Total votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  0\nTotal null votes =  0\nTotal votes of No.1: Nami =  2\nTotal votes of No.2: Chopper =  0\nTotal null votes =  0\nTotal votes of No.1: Nami =  3\nTotal votes of No.2: Chopper =  0\nTotal null votes =  0\nTotal votes of No.1: Nami =  3\nTotal votes of No.2: Chopper =  1\nTotal null votes =  0\nTotal votes of No.1: Nami =  3\nTotal votes of No.2: Chopper =  1\nTotal null votes =  1\n=> No.1 Nami won the election."
+    },
+    {
+      "input": "1\n2\n3\n3\n3\n",
+      "output": "Total votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  0\nTotal null votes =  0\nTotal votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  1\nTotal null votes =  0\nTotal votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  1\nTotal null votes =  1\nTotal votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  1\nTotal null votes =  2\nTotal votes of No.1: Nami =  1\nTotal votes of No.2: Chopper =  1\nTotal null votes =  3\n=> No one won the election."
     }
-  ]
+  ],
+  "hidden_cases": []
 }

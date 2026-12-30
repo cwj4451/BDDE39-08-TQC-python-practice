@@ -4,6 +4,15 @@
       "input": "Red\n#FF0000\nBlack\n#000000\nend\n",
       "output": "Key: Value: Key: Value: Key: Black: #000000\nRed: #FF0000",
       "files": {}
+    },
+    {
+      "input": "Red\n#FF0000\nend\n",
+      "output": "Key: Value: Key: Red: #FF0000"
+    },
+    {
+      "input": "Blue\n#0000FF\nGreen\n#008000\nend\n",
+      "output": "Key: Value: Key: Value: Key: Blue: #0000FF\nGreen: #008000"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

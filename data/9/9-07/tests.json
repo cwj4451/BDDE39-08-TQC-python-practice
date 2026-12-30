@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "input": "read.txt\n",
+      "output": "6 line(s)\n102 word(s)\n614 character(s)"
+    },
+    {
+      "input": "read.txt\n",
+      "input_files": {
+        "read.txt": "Hello world\nPython practice\n"
+      },
+      "output": "2 line(s)\n4 word(s)\n24 character(s)"
+    },
+    {
+      "input": "read.txt\n",
+      "input_files": {
+        "read.txt": "One two three\nFour five\n"
+      },
+      "output": "2 line(s)\n5 word(s)\n19 character(s)"
+    }
+  ],
+  "hidden_cases": []
+}

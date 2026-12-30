@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "P\n",
+      "output": "P is an alphabet."
+    },
+    {
+      "input": "@\n",
+      "output": "@ is a symbol."
+    },
+    {
+      "input": "7\n",
+      "output": "7 is a number."
+    }
+  ],
+  "hidden_cases": []
+}

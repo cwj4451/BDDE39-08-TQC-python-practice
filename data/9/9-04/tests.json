@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "input": "",
+      "output": "Ben 175 65\n\nCathy 155 55\n\nTony 172 75\nAverage height: 167.33\nAverage weight: 65.00\nThe tallest is Ben with 175.00cm\nThe heaviest is Tony with 75.00kg"
+    },
+    {
+      "input": "",
+      "input_files": {
+        "read.txt": "Amy 160 50\nBen 180 70"
+      },
+      "output": "Amy 160 50\n\nBen 180 70\nAverage height: 170.00\nAverage weight: 60.00\nThe tallest is Ben with 180.00cm\nThe heaviest is Ben with 70.00kg"
+    },
+    {
+      "input": "",
+      "input_files": {
+        "read.txt": "Cat 155 45\nDan 175 65\nEve 165 55"
+      },
+      "output": "Cat 155 45\n\nDan 175 65\n\nEve 165 55\nAverage height: 165.00\nAverage weight: 55.00\nThe tallest is Dan with 175.00cm\nThe heaviest is Dan with 65.00kg"
+    }
+  ],
+  "hidden_cases": []
+}

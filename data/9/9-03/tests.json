@@ -6,6 +6,21 @@
       "files": {
         "data.txt": "Ben\nCathy\nTony\nDaisy\nKelvin\nTom\nJoyce\nSarah\n"
       }
+    },
+    {
+      "input": "Ann\nBen\nCat\nDan\nEve\n",
+      "output": "Append completed!\nContent of \"data.txt\":\nBen\nCathy\nTony\nAnn\nBen\nCat\nDan\nEve\n\n",
+      "files": {
+        "data.txt": "Ben\nCathy\nTony\nAnn\nBen\nCat\nDan\nEve\n"
+      }
+    },
+    {
+      "input": "Amy\nBob\nCody\nDee\nEli\n",
+      "output": "Append completed!\nContent of \"data.txt\":\nBen\nCathy\nTony\nAmy\nBob\nCody\nDee\nEli\n\n",
+      "files": {
+        "data.txt": "Ben\nCathy\nTony\nAmy\nBob\nCody\nDee\nEli\n"
+      }
     }
-  ]
+  ],
+  "hidden_cases": []
 }

@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "Kingdom\n",
+      "output": "ASCII code for 'K' is 75\nASCII code for 'i' is 105\nASCII code for 'n' is 110\nASCII code for 'g' is 103\nASCII code for 'd' is 100\nASCII code for 'o' is 111\nASCII code for 'm' is 109\n713"
+    },
+    {
+      "input": "ABC\n",
+      "output": "ASCII code for 'A' is 65\nASCII code for 'B' is 66\nASCII code for 'C' is 67\n198"
+    },
+    {
+      "input": "xyz\n",
+      "output": "ASCII code for 'x' is 120\nASCII code for 'y' is 121\nASCII code for 'z' is 122\n363"
+    }
+  ],
+  "hidden_cases": []
+}

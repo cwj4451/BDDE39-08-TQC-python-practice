@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "-4\n0\n37\n19\n26\n-43\n9\n-9999\n",
+      "output": "(-4, 0, 37, 19, 26, -43, 9)\nLength: 7\nMax: 37\nMin: -43\nSum: 44"
+    },
+    {
+      "input": "1\n2\n3\n-9999\n",
+      "output": "(1, 2, 3)\nLength: 3\nMax: 3\nMin: 1\nSum: 6"
+    },
+    {
+      "input": "-10\n5\n0\n-9999\n",
+      "output": "(-10, 5, 0)\nLength: 3\nMax: 5\nMin: -10\nSum: -5"
+    }
+  ],
+  "hidden_cases": []
+}

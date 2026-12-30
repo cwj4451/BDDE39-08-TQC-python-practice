@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "5\n6\n13\n",
+      "output": "Invalid"
+    },
+    {
+      "input": "1\n1\n1\n",
+      "output": "3"
+    },
+    {
+      "input": "3\n4\n5\n",
+      "output": "12"
+    }
+  ],
+  "hidden_cases": []
+}

@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "6\n4\n8\n39\n12\n3\n-3\n49\n33\n",
+      "output": "Index of the largest number 49 is: (2, 1)\nIndex of the smallest number -3 is: (2, 0)"
+    },
+    {
+      "input": "1\n2\n3\n4\n5\n6\n7\n8\n9\n",
+      "output": "Index of the largest number 9 is: (2, 2)\nIndex of the smallest number 1 is: (0, 0)"
+    },
+    {
+      "input": "9\n8\n7\n6\n5\n4\n3\n2\n1\n",
+      "output": "Index of the largest number 9 is: (0, 0)\nIndex of the smallest number 1 is: (2, 2)"
+    }
+  ],
+  "hidden_cases": []
+}

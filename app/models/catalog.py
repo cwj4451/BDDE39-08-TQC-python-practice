@@ -10,36 +10,6 @@ CATEGORIES = {
     4: "進階控制流程", 5: "函式", 6: "串列",
     7: "數組、集合與詞典", 8: "字串", 9: "檔案與異常處理",
 }
-MARKER = re.compile(r"^範例(輸入|輸出)\s*(\d*)\s*$")
-
-
-def parse_cases(doc):
-    cases = []
-    current = None
-    lines = []
-    pending = None
-
-    def finish():
-        nonlocal pending
-        if current == "輸入":
-            pending = "\n".join(lines).strip("\n")
-            if pending == "無":
-                pending = ""
-        elif current == "輸出" and pending is not None:
-            cases.append({"input": pending + "\n" if pending else "",
-                          "output": "\n".join(lines).strip("\n")})
-            pending = None
-
-    for line in doc.splitlines():
-        marker = MARKER.fullmatch(line.strip())
-        if marker:
-            finish()
-            current = marker.group(1)
-            lines = []
-        elif current:
-            lines.append(line)
-    finish()
-    return cases
 
 
 def display_title(line):
@@ -91,7 +61,7 @@ class Catalog:
                  if p.is_file() and p.suffix.lower() in (".txt", ".dat")}
         test_path = source.parent / "tests.json"
         tests = json.loads(test_path.read_text(encoding="utf-8")) if test_path.exists() else {}
-        cases = tests.get("cases", parse_cases(doc))
+        cases = tests.get("cases", [])
         return {
             **self.index[problem_id], "statement": statement,
             "starter": starter.read_text(encoding="utf-8-sig"), "examples": examples,

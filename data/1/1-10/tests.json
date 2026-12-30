@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "8\n6\n",
+      "output": "Area = 173.8234"
+    },
+    {
+      "input": "3\n4\n",
+      "output": "Area = 6.9282"
+    },
+    {
+      "input": "6\n2\n",
+      "output": "Area = 10.3923"
+    }
+  ],
+  "hidden_cases": []
+}

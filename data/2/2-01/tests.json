@@ -1,4 +1,14 @@
 {
+  "cases": [
+    {
+      "input": "56\n",
+      "output": "56 is an even number."
+    },
+    {
+      "input": "21\n",
+      "output": "21 is not an even number."
+    }
+  ],
   "hidden_cases": [
     {
       "input": "8\n",

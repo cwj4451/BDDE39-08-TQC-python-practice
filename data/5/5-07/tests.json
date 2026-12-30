@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "input": "3\n",
+      "output": "Prime"
+    },
+    {
+      "input": "6\n",
+      "output": "Not Prime"
+    },
+    {
+      "input": "1\n",
+      "output": "Not Prime"
+    },
+    {
+      "input": "0\n",
+      "output": "Not Prime"
+    },
+    {
+      "input": "-5\n",
+      "output": "Not Prime"
+    }
+  ],
+  "hidden_cases": []
+}

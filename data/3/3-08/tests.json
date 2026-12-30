@@ -4,6 +4,15 @@
       "input": "3\n32412\n0\n769\n",
       "output": "Sum of all digits of 32412 is 12\nSum of all digits of 0 is 0\nSum of all digits of 769 is 22",
       "files": {}
+    },
+    {
+      "input": "2\n10\n999\n",
+      "output": "Sum of all digits of 10 is 1\nSum of all digits of 999 is 27"
+    },
+    {
+      "input": "1\n1234\n",
+      "output": "Sum of all digits of 1234 is 10"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

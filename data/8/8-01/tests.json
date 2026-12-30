@@ -1,4 +1,14 @@
 {
+  "cases": [
+    {
+      "input": "Sandwich\n",
+      "output": "Index of 'S': 0\nIndex of 'a': 1\nIndex of 'n': 2\nIndex of 'd': 3\nIndex of 'w': 4\nIndex of 'i': 5\nIndex of 'c': 6\nIndex of 'h': 7"
+    },
+    {
+      "input": "abc\n",
+      "output": "Index of 'a': 0\nIndex of 'b': 1\nIndex of 'c': 2"
+    }
+  ],
   "hidden_cases": [
     {
       "input": "Hi\n",

@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "23.5\n19\n",
+      "output": "Height = 23.50\nWidth = 19.00\nPerimeter = 85.00\nArea = 446.50"
+    },
+    {
+      "input": "2\n3\n",
+      "output": "Height = 2.00\nWidth = 3.00\nPerimeter = 10.00\nArea = 6.00"
+    },
+    {
+      "input": "7.5\n4\n",
+      "output": "Height = 7.50\nWidth = 4.00\nPerimeter = 23.00\nArea = 30.00"
+    }
+  ],
+  "hidden_cases": []
+}

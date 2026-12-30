@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "50000\n1.3\n5\n",
+      "output": "Month \t  Amount\n  1 \t 50054.17\n  2 \t 50108.39\n  3 \t 50162.68\n  4 \t 50217.02\n  5 \t 50271.42\n"
+    },
+    {
+      "input": "1000\n2\n3\n",
+      "output": "Month \t  Amount\n  1 \t 1001.67\n  2 \t 1003.34\n  3 \t 1005.01\n"
+    },
+    {
+      "input": "25000\n1.5\n2\n",
+      "output": "Month \t  Amount\n  1 \t 25031.25\n  2 \t 25062.54\n"
+    }
+  ],
+  "hidden_cases": []
+}

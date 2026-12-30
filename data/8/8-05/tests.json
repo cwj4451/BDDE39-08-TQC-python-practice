@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "python\n",
+      "output": "|python    |\n|  python  |\n|    python|"
+    },
+    {
+      "input": "abcdef\n",
+      "output": "|abcdef    |\n|  abcdef  |\n|    abcdef|"
+    },
+    {
+      "input": "ABC123\n",
+      "output": "|ABC123    |\n|  ABC123  |\n|    ABC123|"
+    }
+  ],
+  "hidden_cases": []
+}

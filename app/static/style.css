@@ -690,3 +690,20 @@ button:disabled {
     white-space: normal;
   }
 }
+.input-help { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
+.input-label { display: block; font-weight: 700; margin-bottom: 5px; }
+.input-actions { display: flex; gap: 8px; margin-bottom: 10px; }
+#result { background: transparent; border: 0; padding: 0; font-family: inherit; }
+#result .result-heading { color: var(--accent); font-size: 17px; margin: 0 0 6px; }
+#result p { margin: 8px 0 4px; color: var(--muted); font-size: 14px; }
+#result pre { background: var(--editor); border: 1px solid var(--line); border-radius: 6px; padding: 10px; }
+.case-results { padding: 0; list-style: none; display: grid; gap: 5px; }
+.case-results li { background: var(--editor); border-radius: 5px; padding: 6px 10px; }
+.case-pass { color: var(--accent); }
+.case-fail { color: #ffb4a9; }
+
+.result-banner { border: 1px solid; border-radius: 9px; padding: 15px 18px; margin: 4px 0 10px; }
+.result-banner.is-pass { background: #163b31; border-color: #42bd95; color: #8ff0c6; }
+.result-banner.is-fail { background: #40242b; border-color: #d4777e; color: #ffb4b4; }
+#result .result-banner h3 { color: inherit; font-size: 23px; margin: 0; }
+#result .result-banner p { color: inherit; margin: 4px 0 0; }

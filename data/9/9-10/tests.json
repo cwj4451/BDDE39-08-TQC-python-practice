@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "input": "",
+      "output": "學號 姓名 性別 科系\n\n101 陳小華 0 餐旅管理\n\n202 李小安 1 廣告\n\n303 張小威 1 英文\n\n404 羅小美 0 法文\n\n505 陳小凱 1 日文\nNumber of males: 3\nNumber of females: 2"
+    },
+    {
+      "input": "",
+      "input_files": {
+        "read.dat": "學號 姓名 性別 科系\n101 Amy 0 English\n102 Ben 1 Math"
+      },
+      "output": "學號 姓名 性別 科系\n\n101 Amy 0 English\n\n102 Ben 1 Math\nNumber of males: 1\nNumber of females: 1"
+    },
+    {
+      "input": "",
+      "input_files": {
+        "read.dat": "學號 姓名 性別 科系\n201 Cat 1 Art\n202 Dan 1 Music\n203 Eve 0 Math"
+      },
+      "output": "學號 姓名 性別 科系\n\n201 Cat 1 Art\n\n202 Dan 1 Music\n\n203 Eve 0 Math\nNumber of males: 2\nNumber of females: 1"
+    }
+  ],
+  "hidden_cases": []
+}

@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "president\ndean\nchair\nstaff\nteacher\nstudent\nend\n",
+      "output": "('president', 'dean', 'chair', 'staff', 'teacher', 'student')\n('president', 'dean', 'chair')\n('staff', 'teacher', 'student')"
+    },
+    {
+      "input": "a\nb\nc\nd\ne\nend\n",
+      "output": "('a', 'b', 'c', 'd', 'e')\n('a', 'b', 'c')\n('c', 'd', 'e')"
+    },
+    {
+      "input": "one\ntwo\nthree\nfour\nfive\nend\n",
+      "output": "('one', 'two', 'three', 'four', 'five')\n('one', 'two', 'three')\n('three', 'four', 'five')"
+    }
+  ],
+  "hidden_cases": []
+}

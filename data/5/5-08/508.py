@@ -26,22 +26,13 @@ x,y
 範例輸出2
 2
 '''
-# 基本的運算思維
-x, y = eval(input())
-def compute(x, y):
-    while y != 0:
-        tmp = y
-        y = x % y
-        x = tmp
-    return x
-print( compute(x, y) )
 
-
-
-# 更快的解法: math.gcd() 是取得最大公因數的函式
-# gcd = Greatest Common Divisor
 import math
-x, y = eval(input())
+
+
 def compute(x, y):
     return math.gcd(x, y)
-print( compute(x, y) )
+
+
+x, y = map(int, input().split(","))
+print(compute(x, y))

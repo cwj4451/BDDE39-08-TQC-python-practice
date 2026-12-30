@@ -13,6 +13,14 @@
       "files": {
         "data.txt": "Apple  Banana \nTomato Pear Durian \n"
       }
+    },
+    {
+      "input": "data.txt\nApple\n",
+      "output": "=== Before the deletion\nApple Kiwi Banana \nTomato Pear Durian \n\n=== After the deletion\n Kiwi Banana \nTomato Pear Durian \n\n",
+      "files": {
+        "data.txt": " Kiwi Banana \nTomato Pear Durian \n"
+      }
     }
-  ]
+  ],
+  "hidden_cases": []
 }

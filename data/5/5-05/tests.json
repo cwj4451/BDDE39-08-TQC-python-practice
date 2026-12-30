@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "e\n5\n4\n",
+      "output": "e e e e e \ne e e e e \ne e e e e \ne e e e e "
+    },
+    {
+      "input": "a\n3\n2\n",
+      "output": "a a a \na a a "
+    },
+    {
+      "input": "z\n8\n6\n",
+      "output": "z z z z z z z z \nz z z z z z z z \nz z z z z z z z \nz z z z z z z z \nz z z z z z z z \nz z z z z z z z "
+    }
+  ],
+  "hidden_cases": []
+}

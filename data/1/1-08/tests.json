@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "2\n1\n5.5\n8\n",
+      "output": "( 2 , 1 )\n( 5.5 , 8 )\nDistance = 7.8262"
+    },
+    {
+      "input": "0\n0\n3\n4\n",
+      "output": "( 0 , 0 )\n( 3 , 4 )\nDistance = 5.0000"
+    },
+    {
+      "input": "-2\n3\n4\n-1\n",
+      "output": "( -2 , 3 )\n( 4 , -1 )\nDistance = 7.2111"
+    }
+  ],
+  "hidden_cases": []
+}

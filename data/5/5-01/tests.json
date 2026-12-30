@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "Information Management\n123456789\nTina Chen\n",
+      "output": "Department: Information Management\nStudent ID: 123456789\nName: Tina Chen"
+    },
+    {
+      "input": "Computer Science\n123456\nAmy Lin\n",
+      "output": "Department: Computer Science\nStudent ID: 123456\nName: Amy Lin"
+    },
+    {
+      "input": "English\n987654\nBen Chen\n",
+      "output": "Department: English\nStudent ID: 987654\nName: Ben Chen"
+    }
+  ],
+  "hidden_cases": []
+}

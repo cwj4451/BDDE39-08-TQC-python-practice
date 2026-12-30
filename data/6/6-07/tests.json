@@ -4,6 +4,15 @@
       "input": "78\n89\n88\n70\n60\n90\n78\n66\n68\n78\n69\n97\n70\n89\n90\n",
       "output": "The 1st student:\nThe 2nd student:\nThe 3rd student:\nStudent 1\n#Sum 385\n#Average 77.00\nStudent 2\n#Sum 380\n#Average 76.00\nStudent 3\n#Sum 415\n#Average 83.00",
       "files": {}
+    },
+    {
+      "input": "60\n61\n62\n63\n64\n70\n71\n72\n73\n74\n80\n81\n82\n83\n84\n",
+      "output": "The 1st student:\nThe 2nd student:\nThe 3rd student:\nStudent 1\n#Sum 310\n#Average 62.00\nStudent 2\n#Sum 360\n#Average 72.00\nStudent 3\n#Sum 410\n#Average 82.00"
+    },
+    {
+      "input": "90\n90\n90\n90\n90\n80\n80\n80\n80\n80\n70\n70\n70\n70\n70\n",
+      "output": "The 1st student:\nThe 2nd student:\nThe 3rd student:\nStudent 1\n#Sum 450\n#Average 90.00\nStudent 2\n#Sum 400\n#Average 80.00\nStudent 3\n#Sum 350\n#Average 70.00"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

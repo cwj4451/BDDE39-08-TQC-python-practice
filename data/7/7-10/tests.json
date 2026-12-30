@@ -4,6 +4,15 @@
       "input": "123\nJennifer\nend\n123\n",
       "output": "Key: Value: Key: Search key: True",
       "files": {}
+    },
+    {
+      "input": "a\napple\nend\na\n",
+      "output": "Key: Value: Key: Search key: True"
+    },
+    {
+      "input": "a\napple\nend\nb\n",
+      "output": "Key: Value: Key: Search key: False"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

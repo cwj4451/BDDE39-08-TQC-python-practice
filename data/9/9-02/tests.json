@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "input": "",
+      "output": "660"
+    },
+    {
+      "input": "",
+      "input_files": {
+        "read.txt": "1 2 3"
+      },
+      "output": "6"
+    },
+    {
+      "input": "",
+      "input_files": {
+        "read.txt": "10 20 30 40"
+      },
+      "output": "100"
+    }
+  ],
+  "hidden_cases": []
+}

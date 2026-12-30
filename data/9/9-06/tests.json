@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "data.txt\npen\nsneakers\n",
+      "output": "=== Before the replacement\nwatch shoes skirt\npen trunks pants\n=== After the replacement\nwatch shoes skirt\nsneakers trunks pants"
+    },
+    {
+      "input": "data.txt\nwatch\nclock\n",
+      "output": "=== Before the replacement\nwatch shoes skirt\npen trunks pants\n=== After the replacement\nclock shoes skirt\npen trunks pants"
+    },
+    {
+      "input": "data.txt\npants\nshirt\n",
+      "output": "=== Before the replacement\nwatch shoes skirt\npen trunks pants\n=== After the replacement\nwatch shoes skirt\npen trunks shirt"
+    }
+  ],
+  "hidden_cases": []
+}

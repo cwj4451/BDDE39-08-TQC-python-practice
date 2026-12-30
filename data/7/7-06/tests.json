@@ -4,6 +4,15 @@
       "input": "3\nThe quick brown fox jumps over the lazy dog\nLearning Python is funny\nPack my box with five dozen liquor jugs\n",
       "output": "True\nFalse\nTrue",
       "files": {}
+    },
+    {
+      "input": "2\nHello world\nSphinx of black quartz judge my vow\n",
+      "output": "False\nTrue"
+    },
+    {
+      "input": "1\nabc\n",
+      "output": "False"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

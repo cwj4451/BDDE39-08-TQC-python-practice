@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "10\n",
+      "output": "Radius = 10.00\nPerimeter = 62.83\nArea = 314.16"
+    },
+    {
+      "input": "2.5\n",
+      "output": "Radius = 2.50\nPerimeter = 15.71\nArea = 19.63"
+    },
+    {
+      "input": "1\n",
+      "output": "Radius = 1.00\nPerimeter = 6.28\nArea = 3.14"
+    }
+  ],
+  "hidden_cases": []
+}

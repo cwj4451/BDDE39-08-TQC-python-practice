@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "20\n40\n60\n80\n100\n",
+      "output": "20 40 60 80 100\nSum = 300.0\nAverage = 60.0"
+    },
+    {
+      "input": "88.7\n12\n56\n132.55\n3\n",
+      "output": "88.7 12 56 132.55 3\nSum = 292.2\nAverage = 58.5"
+    },
+    {
+      "input": "1\n2\n3\n4\n5\n",
+      "output": "1 2 3 4 5\nSum = 15.0\nAverage = 3.0"
+    }
+  ],
+  "hidden_cases": []
+}

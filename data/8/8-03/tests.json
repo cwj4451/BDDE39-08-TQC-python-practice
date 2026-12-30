@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "Many foreign students study in FJU\n",
+      "output": "study in FJU"
+    },
+    {
+      "input": "one two three four five\n",
+      "output": "three four five"
+    },
+    {
+      "input": "learn Python with small examples\n",
+      "output": "with small examples"
+    }
+  ],
+  "hidden_cases": []
+}

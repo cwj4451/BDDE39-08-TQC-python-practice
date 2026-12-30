@@ -4,6 +4,15 @@
       "input": "Math\nEnglish\nend\nMath\nChinese\nend\n",
       "output": "Enter group X's subjects:\nEnter group Y's subjects:\n['Chinese', 'English', 'Math']\n['Math']\n['Chinese']\n['Chinese', 'English']",
       "files": {}
+    },
+    {
+      "input": "Math\nEnglish\nend\nMath\nArt\nend\n",
+      "output": "Enter group X's subjects:\nEnter group Y's subjects:\n['Art', 'English', 'Math']\n['Math']\n['Art']\n['Art', 'English']"
+    },
+    {
+      "input": "Art\nend\nMusic\nend\n",
+      "output": "Enter group X's subjects:\nEnter group Y's subjects:\n['Art', 'Music']\n[]\n['Music']\n['Art', 'Music']"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

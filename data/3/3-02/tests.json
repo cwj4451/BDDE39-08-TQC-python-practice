@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "14\n1144\n",
+      "output": "327714"
+    },
+    {
+      "input": "2\n10\n",
+      "output": "30"
+    },
+    {
+      "input": "5\n20\n",
+      "output": "104"
+    }
+  ],
+  "hidden_cases": []
+}

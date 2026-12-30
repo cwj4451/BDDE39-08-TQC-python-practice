@@ -4,6 +4,15 @@
       "input": "a\napple\nb\nbanana\nend\na\nant\nend\n",
       "output": "Create dict1:\nKey: Value: Key: Value: Key: Create dict2:\nKey: Value: Key: a: ant\nb: banana",
       "files": {}
+    },
+    {
+      "input": "a\napple\nend\na\nant\nend\n",
+      "output": "Create dict1:\nKey: Value: Key: Create dict2:\nKey: Value: Key: a: ant"
+    },
+    {
+      "input": "b\nblue\nend\nc\ncyan\nend\n",
+      "output": "Create dict1:\nKey: Value: Key: Create dict2:\nKey: Value: Key: b: blue\nc: cyan"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "read.txt\n3\n",
+      "output": "a\nis\nprogramming"
+    },
+    {
+      "input": "read.txt\n1\n",
+      "output": "C\nIt\nIts\nJava\nThe\nWe\nWhat\nallows\nanything\nare\nas\nautomatic\nbeginner\nbest\nby\ncomprehensive\nconcepts\ndesign\nemphasizes\nexercise\nexpress\nfamiliar\nfeatures\nfewer\nfor\nfunctional\ngeneral\nhas\nhave\nhigh\nimperative\nincluding\nintermediate\ninterpreted\nits\nlanguages\nlarge\nlearn\nlevel\nlibrary\nlines\nmanagement\nmemory\nmultiple\nobject\nof\noriented\nparadigms\nphilosophy\npossible\npractice\nprocedural\nprogrammers\npurpose\nquestions\nreadability\nsection\nstandard\nstarted\nstyles\nsuch\nsupports\nsyntax\nsystem\nthan\nthis\nthose\ntype\nused\nway\nwe\nwho\nwidely\nwith"
+    },
+    {
+      "input": "read.txt\n2\n",
+      "output": "code\ndynamic\nin\nlanguage\nor\nto"
+    }
+  ],
+  "hidden_cases": []
+}

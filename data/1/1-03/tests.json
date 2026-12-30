@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "I\nenjoy\nlearning\nPython\n",
+      "output": "|         I      enjoy|\n|  learning     Python|\n|I          enjoy     |\n|learning   Python    |"
+    },
+    {
+      "input": "We\nlove\ncoding\nPython\n",
+      "output": "|        We       love|\n|    coding     Python|\n|We         love      |\n|coding     Python    |"
+    },
+    {
+      "input": "I\ncan\nwrite\ncode\n",
+      "output": "|         I        can|\n|     write       code|\n|I          can       |\n|write      code      |"
+    }
+  ],
+  "hidden_cases": []
+}

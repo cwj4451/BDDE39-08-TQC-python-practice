@@ -6,6 +6,21 @@
       "files": {
         "data.dat": "Karen 123456789\nBonnie 235689147\nSimon 987612345\nLouis 675489321\nAndy 019238475\n"
       }
+    },
+    {
+      "input": "Ann 123\nBen 456\nCat 789\nDan 012\nEve 345\n",
+      "output": "The content of \"data.dat\":\nAnn 123\n\nBen 456\n\nCat 789\n\nDan 012\n\nEve 345\n\n",
+      "files": {
+        "data.dat": "Ann 123\nBen 456\nCat 789\nDan 012\nEve 345\n"
+      }
+    },
+    {
+      "input": "Amy 111\nBob 222\nCody 333\nDee 444\nEli 555\n",
+      "output": "The content of \"data.dat\":\nAmy 111\n\nBob 222\n\nCody 333\n\nDee 444\n\nEli 555\n\n",
+      "files": {
+        "data.dat": "Amy 111\nBob 222\nCody 333\nDee 444\nEli 555\n"
+      }
     }
-  ]
+  ],
+  "hidden_cases": []
 }

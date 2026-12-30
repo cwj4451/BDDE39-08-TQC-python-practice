@@ -4,6 +4,15 @@
       "input": "176\n80\n170\n100\n-9999\n",
       "output": "BMI: 25.83\nState: over weight\nBMI: 34.60\nState: fat",
       "files": {}
+    },
+    {
+      "input": "160\n50\n-9999\n",
+      "output": "BMI: 19.53\nState: normal"
+    },
+    {
+      "input": "180\n90\n-9999\n",
+      "output": "BMI: 27.78\nState: over weight"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

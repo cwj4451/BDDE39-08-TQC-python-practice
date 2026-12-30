@@ -4,6 +4,15 @@
       "input": "3\n28\n-2\n7\n39\n2\n77\n0\n3\n28\n12\n99\n39\n7\n-1\n-2\n65\n",
       "output": "Input to set1:\nInput to set2:\nInput to set3:\nset2 is subset of set1: False\nset3 is superset of set1: True",
       "files": {}
+    },
+    {
+      "input": "1\n2\n3\n4\n5\n1\n2\n3\n1\n2\n3\n4\n5\n6\n7\n8\n9\n",
+      "output": "Input to set1:\nInput to set2:\nInput to set3:\nset2 is subset of set1: True\nset3 is superset of set1: True"
+    },
+    {
+      "input": "1\n2\n3\n4\n5\n6\n7\n8\n1\n2\n3\n4\n5\n6\n7\n8\n9\n",
+      "output": "Input to set1:\nInput to set2:\nInput to set3:\nset2 is subset of set1: False\nset3 is superset of set1: True"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

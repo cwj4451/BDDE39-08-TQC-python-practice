@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "30\n20\n*\n",
+      "output": "600"
+    },
+    {
+      "input": "8\n3\n+\n",
+      "output": "11"
+    },
+    {
+      "input": "12\n5\n/\n",
+      "output": "2.4"
+    }
+  ],
+  "hidden_cases": []
+}

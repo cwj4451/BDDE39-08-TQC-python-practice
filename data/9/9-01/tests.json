@@ -6,6 +6,13 @@
       "files": {
         "write.txt": "Leon 87\nBen 90\nSam 77\nKaren 92\nKelena 92\n"
       }
+    },
+    {
+      "input": "Ann 80\nBen 70\nCat 60\nDan 90\nEve 100\n",
+      "output": "",
+      "files": {
+        "write.txt": "Ann 80\nBen 70\nCat 60\nDan 90\nEve 100\n"
+      }
     }
   ],
   "hidden_cases": [

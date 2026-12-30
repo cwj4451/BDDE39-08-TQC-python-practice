@@ -66,8 +66,55 @@ async function load() {
   }
 }
 document.querySelector("#sample").addEventListener("click", () => {
-  stdin.value = problem.sample_input;
+  stdin.value = problem?.sample_input || "";
+  stdin.focus();
 });
+document.querySelector("#clear-input").addEventListener("click", () => {
+  stdin.value = "";
+  stdin.focus();
+});
+const statusLabels = {
+  "OK": "執行成功",
+  "Accepted": "通過",
+  "Failed": "不符合",
+  "Wrong Answer": "輸出不符",
+  "Syntax Error": "語法錯誤",
+  "Runtime Error": "執行錯誤",
+  "Time Limit Exceeded": "執行逾時",
+  "Output Limit Exceeded": "輸出超過限制"
+};
+function showResult(action, body) {
+  result.replaceChildren();
+  const heading = document.createElement("h3");
+  heading.className = "result-heading";
+  heading.textContent = statusLabels[body.status] || body.status;
+  result.append(heading);
+  if (action === "run") {
+    if (body.stdout) {
+      addText(result, "p", "程式輸出");
+      addText(result, "pre", body.stdout);
+    } else {
+      addText(result, "p", "沒有標準輸出。");
+    }
+    if (body.stderr) {
+      addText(result, "p", "Python 錯誤訊息");
+      addText(result, "pre", body.stderr);
+    }
+    return;
+  }
+  const banner = document.createElement("div");
+  const passed = body.status === "Accepted";
+  banner.className = "result-banner " + (passed ? "is-pass" : "is-fail");
+  addText(banner, "h3", passed ? "✓ 批改通過" : "✕ 批改失敗");
+  if (!passed) {
+    const reasons = [...new Set(body.cases.filter(c => c.status !== "Accepted")
+      .map(c => statusLabels[c.status] || c.status))];
+    addText(banner, "p", reasons.join("、") || "程式結果不符合要求");
+  } else {
+    addText(banner, "p", "程式符合目前的測試要求。");
+  }
+  result.replaceChildren(banner);
+}
 async function execute(action) {
   buttons.forEach(b => { b.disabled = true; });
   tab("result");
@@ -79,9 +126,7 @@ async function execute(action) {
     });
     const body = await response.json();
     if (!response.ok) throw new Error(body.error || "請求失敗");
-    result.textContent = action === "run"
-      ? body.status + "\n\n輸出\n" + body.stdout + (body.stderr ? "\n錯誤訊息\n" + body.stderr : "")
-      : body.status + "\n" + body.cases.map((c, i) => "測試 " + (i + 1) + " · " + c.status).join("\n");
+    showResult(action, body);
   } catch (e) { result.textContent = e.message; }
   finally { buttons.forEach(b => { b.disabled = false; }); }
 }

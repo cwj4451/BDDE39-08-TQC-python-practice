@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "1992\n",
+      "output": "1992 is a leap year."
+    },
+    {
+      "input": "2010\n",
+      "output": "2010 is not a leap year."
+    },
+    {
+      "input": "2000\n",
+      "output": "2000 is a leap year."
+    }
+  ],
+  "hidden_cases": []
+}

@@ -4,6 +4,15 @@
       "input": "75\n39\n100\n85\n65\n-9999\n",
       "output": "C\nE\nA\nB\nD",
       "files": {}
+    },
+    {
+      "input": "90\n80\n70\n60\n59\n-9999\n",
+      "output": "A\nB\nC\nD\nE"
+    },
+    {
+      "input": "0\n100\n-9999\n",
+      "output": "E\nA"
     }
-  ]
+  ],
+  "hidden_cases": []
 }

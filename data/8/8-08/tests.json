@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "329-48-4977\n",
+      "output": "Valid SSN"
+    },
+    {
+      "input": "837-a3-3000\n",
+      "output": "Invalid SSN"
+    },
+    {
+      "input": "123-45-6789\n",
+      "output": "Valid SSN"
+    }
+  ],
+  "hidden_cases": []
+}

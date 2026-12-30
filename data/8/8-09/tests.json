@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "39Gfjkd98\n",
+      "output": "Valid password"
+    },
+    {
+      "input": "39dk8fh\n",
+      "output": "Invalid password"
+    },
+    {
+      "input": "Abcdef12\n",
+      "output": "Valid password"
+    }
+  ],
+  "hidden_cases": []
+}

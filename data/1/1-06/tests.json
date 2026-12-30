@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "10\n25\n3\n",
+      "output": "Speed = 10.8"
+    },
+    {
+      "input": "5\n30\n2\n",
+      "output": "Speed = 13.6"
+    },
+    {
+      "input": "12\n45\n4.5\n",
+      "output": "Speed = 13.2"
+    }
+  ],
+  "hidden_cases": []
+}

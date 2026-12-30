@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "34\n18\n22\n32\n18\n29\n30\n38\n42\n18\n",
+      "output": "18\n3"
+    },
+    {
+      "input": "1\n1\n1\n2\n3\n4\n5\n6\n7\n8\n",
+      "output": "1\n3"
+    },
+    {
+      "input": "9\n8\n7\n6\n5\n4\n3\n2\n2\n2\n",
+      "output": "2\n3"
+    }
+  ],
+  "hidden_cases": []
+}

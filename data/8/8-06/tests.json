@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "Our country is beautiful\nu\n",
+      "output": "u occurs 4 time(s)"
+    },
+    {
+      "input": "banana\na\n",
+      "output": "a occurs 3 time(s)"
+    },
+    {
+      "input": "hello\nz\n",
+      "output": "z occurs 0 time(s)"
+    }
+  ],
+  "hidden_cases": []
+}

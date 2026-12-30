@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "-2 34 18 29 -56\n",
+      "output": "Total = 23\nAverage = 4.6"
+    },
+    {
+      "input": "1 2 3 4 5\n",
+      "output": "Total = 15\nAverage = 3.0"
+    },
+    {
+      "input": "-5 0 5 10 15\n",
+      "output": "Total = 25\nAverage = 5.0"
+    }
+  ],
+  "hidden_cases": []
+}

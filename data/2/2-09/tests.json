@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "7\n20\n",
+      "output": "Inside"
+    },
+    {
+      "input": "30\n35\n",
+      "output": "Outside"
+    },
+    {
+      "input": "5\n6\n",
+      "output": "Inside"
+    }
+  ],
+  "hidden_cases": []
+}

@@ -3,7 +3,7 @@ from unittest.mock import patch
 
 from app import create_app, normalize
 from app.models.catalog import Catalog
-from app.services.runner import DockerRunner, RunnerUnavailable
+from app.services.runner import LocalRunner, RunnerUnavailable
 
 
 class FakeRunner:
@@ -26,6 +26,8 @@ class AppTests(unittest.TestCase):
 
     def test_catalog_and_pages(self):
         self.assertEqual(len(self.catalog.list()), 90)
+        for source, _ in self.catalog.paths.values():
+            self.assertTrue((source.parent / "tests.json").is_file(), str(source.parent))
         self.assertTrue(all(self.catalog.get(p["id"])["cases"] for p in self.catalog.list()))
         client = self.client(FakeRunner({}))
         self.assertEqual(client.get("/").status_code, 200)
@@ -81,9 +83,6 @@ class AppTests(unittest.TestCase):
         self.assertEqual(runner.calls[0][3], [])
 
     def test_unavailable(self):
-        with patch("app.services.runner.shutil.which", return_value=None):
-            with self.assertRaises(RunnerUnavailable):
-                DockerRunner().run("pass", "", {})
         class Unavailable:
             def run(self, *args):
                 raise RunnerUnavailable("Docker unavailable")
