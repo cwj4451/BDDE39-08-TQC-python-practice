@@ -1,3 +1,21 @@
+const sidebarToggle = document.querySelector("#sidebar-toggle");
+const layout = document.querySelector(".layout");
+function setSidebarCollapsed(collapsed) {
+  layout.classList.toggle("sidebar-collapsed", collapsed);
+  sidebarToggle.setAttribute("aria-expanded", String(!collapsed));
+  sidebarToggle.textContent = collapsed ? "›" : "‹";
+  const label = collapsed ? "展開題目清單" : "收起題目清單";
+  sidebarToggle.setAttribute("aria-label", label);
+  sidebarToggle.title = label;
+  try { localStorage.setItem("tqc-sidebar-collapsed", String(collapsed)); } catch (_) {}
+}
+try {
+  if (localStorage.getItem("tqc-sidebar-collapsed") === "true") setSidebarCollapsed(true);
+} catch (_) {}
+sidebarToggle.addEventListener("click", () => {
+  setSidebarCollapsed(!layout.classList.contains("sidebar-collapsed"));
+});
+
 const workspaceId = document.querySelector("#workspace")?.dataset.id || "";
 const selectedCategory = new URLSearchParams(location.search).get("category");
 const groups = [...document.querySelectorAll(".category-group")];

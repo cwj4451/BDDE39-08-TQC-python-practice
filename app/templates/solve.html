@@ -2,8 +2,11 @@
 {% block title %}解題工作區{% endblock %}
 {% block content %}
 <div id="workspace" data-id="{{ problem_id }}">
-  <div class="breadcrumb"><a href="{{ url_for('problems.index') }}">題庫</a> <span>/</span> <span id="crumb-category">解題工作區</span> <span>/</span> <span id="crumb-number">{{ problem_id }}</span></div>
-  <div class="workspace-heading"><div><p class="eyebrow" id="problem-number">PROBLEM</p><h1 id="problem-title">載入題目中…</h1></div><span class="badge" id="problem-category"></span></div>
+  <div class="breadcrumb"><a href="{{ url_for('problems.index') }}">題庫</a><span>/</span><span id="crumb-category">解題工作區</span><span>/</span><span id="crumb-number">{{ problem_id }}</span></div>
+  <div class="workspace-heading">
+    <div><p class="eyebrow" id="problem-number">PROBLEM</p><h1 id="problem-title">載入題目中…</h1></div>
+    <span class="badge" id="problem-category"></span>
+  </div>
   <nav class="problem-navigation" aria-label="相鄰題目">
     <a class="secondary adjacent" data-adjacent="prev" aria-disabled="true">← 上一題</a>
     <a class="secondary adjacent" data-adjacent="next" aria-disabled="true">下一題 →</a>
@@ -12,10 +15,7 @@
   <div class="work-grid" id="work-grid" hidden>
     <article class="panel reading">
       <div class="panel-heading"><h2>題目說明</h2></div>
-      <div class="reading-content">
-        <div class="statement" id="statement"></div>
-        <div id="samples"></div>
-      </div>
+      <div class="reading-content"><div class="statement" id="statement"></div><div id="samples"></div></div>
     </article>
     <section class="panel editor-panel">
       <div class="panel-heading"><h2>程式編輯器</h2><span class="file-tab"><i class="live-dot"></i> main.py</span></div>
@@ -30,18 +30,12 @@
           <button class="tab" data-tab="result">執行結果</button>
         </div>
         <div id="input-pane">
-          <p class="input-help">輸入程式執行時要讀取的資料。每次呼叫 <code>input()</code> 會讀取一行。</p>
+          <p class="input-help">每次呼叫 <code>input()</code> 會讀取一行。提交批改會使用系統測試資料。</p>
           <label for="stdin" class="input-label">測試資料</label>
-          <textarea id="stdin" rows="4" spellcheck="false" placeholder="例如需要輸入兩個數字時：&#10;10&#10;20"></textarea>
-          <div class="input-actions">
-            <button id="sample" class="secondary small">載入測試範例</button>
-            <button id="clear-input" class="secondary small">清空輸入</button>
-          </div>
-          <p class="input-help">填寫後按「執行程式」查看輸出。提交批改會使用系統測試資料。</p>
+          <textarea id="stdin" rows="4" spellcheck="false" placeholder="每行輸入一筆資料"></textarea>
+          <div class="input-actions"><button id="sample" class="secondary small">載入測試範例</button><button id="clear-input" class="secondary small">清空輸入</button></div>
         </div>
-        <div id="result-pane" hidden>
-          <div id="result" role="status" aria-live="polite">尚未執行</div>
-        </div>
+        <div id="result-pane" hidden><div id="result" role="status" aria-live="polite">尚未執行</div></div>
       </div>
     </section>
   </div>

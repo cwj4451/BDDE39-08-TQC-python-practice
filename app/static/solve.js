@@ -32,6 +32,26 @@ function addText(parent, tag, value) {
   parent.append(el);
   return el;
 }
+function renderStatement(text) {
+  const container = document.querySelector("#statement");
+  container.replaceChildren();
+  const parts = text.split(/(?=^\s*[123]\.\s*(?:題目說明|設計說明|輸入輸出)[：:])/m);
+  for (const part of parts) {
+    const trimmed = part.trim();
+    if (!trimmed) continue;
+    const match = trimmed.match(/^[123]\.\s*(題目說明|設計說明|輸入輸出)[：:]\s*/);
+    if (!match) {
+      addText(container, "p", trimmed);
+      continue;
+    }
+    const section = document.createElement("section");
+    section.className = "statement-section";
+    addText(section, "h3", match[1]);
+    addText(section, "p", trimmed.slice(match[0].length));
+    container.append(section);
+  }
+}
+
 async function load() {
   const status = document.querySelector("#load-status");
   try {
@@ -43,7 +63,7 @@ async function load() {
     document.querySelector("#problem-category").textContent = problem.category_name;
     document.querySelector("#crumb-category").textContent = problem.category_name;
     document.querySelector("#crumb-number").textContent = problem.number;
-    document.querySelector("#statement").textContent = problem.statement;
+    renderStatement(problem.statement);
     const samples = document.querySelector("#samples");
     if (problem.examples) {
       const block = document.createElement("section");

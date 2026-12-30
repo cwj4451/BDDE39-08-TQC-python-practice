@@ -8,17 +8,21 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="{{ url_for('problems.index') }}"><span class="brand-mark">&gt;_</span> TQC Python <span class="brand-light">練習站</span></a>
+    <a class="brand" href="{{ url_for('problems.index') }}">
+      <span class="brand-mark" aria-hidden="true">&gt;_</span>
+      <span>TQC Python <span class="brand-light">練習站</span></span>
+    </a>
     <span class="top-label"><i class="live-dot"></i> Python 3 工作區</span>
   </header>
   <div class="layout">
-    <aside class="sidebar">
-      <p class="side-heading">題型分類</p>
+    <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-controls="topic-sidebar" aria-expanded="true" aria-label="收起題目清單" title="收起題目清單">‹</button>
+    <aside class="sidebar" id="topic-sidebar">
+      <p class="side-heading">題目導覽</p>
       <nav aria-label="題型分類">
         <a class="nav-item all-problems" href="{{ url_for('problems.index') }}"><span class="nav-number">▦</span> 全部題目</a>
         {% for number, name in categories.items() %}
         <details class="category-group" data-category="{{ number }}">
-          <summary class="nav-item"><span class="nav-number">{{ '%02d'|format(number) }}</span> {{ name }} <span class="chevron" aria-hidden="true">›</span></summary>
+          <summary class="nav-item"><span class="nav-number">{{ '%02d'|format(number) }}</span><span>{{ name }}</span><span class="chevron" aria-hidden="true">›</span></summary>
           <div class="category-problems"><span class="nav-loading">載入中…</span></div>
         </details>
         {% endfor %}
