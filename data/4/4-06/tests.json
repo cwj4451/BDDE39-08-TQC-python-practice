@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "176\n80\n170\n100\n-9999\n",
+      "output": "BMI: 25.83\nState: over weight\nBMI: 34.60\nState: fat",
+      "files": {}
+    }
+  ]
+}

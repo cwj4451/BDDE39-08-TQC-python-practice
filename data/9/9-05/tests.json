@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "input": "data.txt\nTomato\n",
+      "output": "=== Before the deletion\nApple Kiwi Banana \nTomato Pear Durian \n\n=== After the deletion\nApple Kiwi Banana \n Pear Durian \n\n",
+      "files": {
+        "data.txt": "Apple Kiwi Banana \n Pear Durian \n"
+      }
+    },
+    {
+      "input": "data.txt\nKiwi\n",
+      "output": "=== Before the deletion\nApple Kiwi Banana \nTomato Pear Durian \n\n=== After the deletion\nApple  Banana \nTomato Pear Durian \n\n",
+      "files": {
+        "data.txt": "Apple  Banana \nTomato Pear Durian \n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "3\n32412\n0\n769\n",
+      "output": "Sum of all digits of 32412 is 12\nSum of all digits of 0 is 0\nSum of all digits of 769 is 22",
+      "files": {}
+    }
+  ]
+}

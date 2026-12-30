@@ -1,0 +1,9 @@
+{
+  "hidden_cases": [
+    {
+      "input": "Hi\n",
+      "output": "Index of 'H': 0\nIndex of 'i': 1",
+      "files": {}
+    }
+  ]
+}

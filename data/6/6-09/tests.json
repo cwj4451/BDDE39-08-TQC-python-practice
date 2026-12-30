@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "3\n5\n7\n5\n6\n9\n8\n3\n",
+      "output": "Enter matrix 1:\n[1, 1]: [1, 2]: [2, 1]: [2, 2]: Enter matrix 2:\n[1, 1]: [1, 2]: [2, 1]: [2, 2]: Matrix 1:\n3 5 \n7 5 \nMatrix 2:\n6 9 \n8 3 \nSum of 2 matrices:\n9 14 \n15 8 ",
+      "files": {}
+    }
+  ]
+}

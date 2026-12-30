@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {
+      "input": "Karen 123456789\nBonnie 235689147\nSimon 987612345\nLouis 675489321\nAndy 019238475\n",
+      "output": "The content of \"data.dat\":\nKaren 123456789\n\nBonnie 235689147\n\nSimon 987612345\n\nLouis 675489321\n\nAndy 019238475\n\n",
+      "files": {
+        "data.dat": "Karen 123456789\nBonnie 235689147\nSimon 987612345\nLouis 675489321\nAndy 019238475\n"
+      }
+    }
+  ]
+}

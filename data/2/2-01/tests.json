@@ -1,0 +1,14 @@
+{
+  "hidden_cases": [
+    {
+      "input": "8\n",
+      "output": "8 is an even number.",
+      "files": {}
+    },
+    {
+      "input": "7\n",
+      "output": "7 is not an even number.",
+      "files": {}
+    }
+  ]
+}

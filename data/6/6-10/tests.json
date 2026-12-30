@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n",
+      "output": "Week 1:\nDay 1:Day 2:Day 3:Week 2:\nDay 1:Day 2:Day 3:Week 3:\nDay 1:Day 2:Day 3:Week 4:\nDay 1:Day 2:Day 3:Average: 25.50\nHighest: 31\nLowest: 20",
+      "files": {}
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}題庫{% endblock %} · TQC Python 練習站</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="{{ url_for('problems.index') }}"><span class="brand-mark">&gt;_</span> TQC Python <span class="brand-light">練習站</span></a>
+    <span class="top-label"><i class="live-dot"></i> Python 3 工作區</span>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <p class="side-heading">題型分類</p>
+      <nav aria-label="題型分類">
+        <a class="nav-item all-problems" href="{{ url_for('problems.index') }}"><span class="nav-number">▦</span> 全部題目</a>
+        {% for number, name in categories.items() %}
+        <details class="category-group" data-category="{{ number }}">
+          <summary class="nav-item"><span class="nav-number">{{ '%02d'|format(number) }}</span> {{ name }} <span class="chevron" aria-hidden="true">›</span></summary>
+          <div class="category-problems"><span class="nav-loading">載入中…</span></div>
+        </details>
+        {% endfor %}
+      </nav>
+      <div class="side-note">TQC+ 程式語言 Python<br><span>九大題型練習</span></div>
+    </aside>
+    <main class="main">{% block content %}{% endblock %}</main>
+  </div>
+  <script src="{{ url_for('static', filename='navigation.js') }}" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

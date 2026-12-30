@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "a\napple\nb\nbanana\nend\na\nant\nend\n",
+      "output": "Create dict1:\nKey: Value: Key: Value: Key: Create dict2:\nKey: Value: Key: a: ant\nb: banana",
+      "files": {}
+    }
+  ]
+}

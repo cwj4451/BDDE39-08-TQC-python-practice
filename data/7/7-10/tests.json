@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "123\nJennifer\nend\n123\n",
+      "output": "Key: Value: Key: Search key: True",
+      "files": {}
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "75\n39\n100\n85\n65\n-9999\n",
+      "output": "C\nE\nA\nB\nD",
+      "files": {}
+    }
+  ]
+}

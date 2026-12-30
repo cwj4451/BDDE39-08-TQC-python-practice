@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "3\nThe quick brown fox jumps over the lazy dog\nLearning Python is funny\nPack my box with five dozen liquor jugs\n",
+      "output": "True\nFalse\nTrue",
+      "files": {}
+    }
+  ]
+}

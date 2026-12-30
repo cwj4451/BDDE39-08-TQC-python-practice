@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "78\n89\n88\n70\n60\n90\n78\n66\n68\n78\n69\n97\n70\n89\n90\n",
+      "output": "The 1st student:\nThe 2nd student:\nThe 3rd student:\nStudent 1\n#Sum 385\n#Average 77.00\nStudent 2\n#Sum 380\n#Average 76.00\nStudent 3\n#Sum 415\n#Average 83.00",
+      "files": {}
+    }
+  ]
+}

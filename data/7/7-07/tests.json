@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "input": "Math\nEnglish\nend\nMath\nChinese\nend\n",
+      "output": "Enter group X's subjects:\nEnter group Y's subjects:\n['Chinese', 'English', 'Math']\n['Math']\n['Chinese']\n['Chinese', 'English']",
+      "files": {}
+    }
+  ]
+}
